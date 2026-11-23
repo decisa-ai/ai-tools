@@ -49,6 +49,8 @@ Isso te dá, em um único passo:
   - **signals-diagnostics** — triagem somente leitura quando o rastreamento parece
     quebrado: isole se os eventos não estão chegando, estão sem mapeamento ou não
     estão sendo entregues.
+  - **search-console** — leitura dos dados da busca orgânica do Google com os limites
+    de cobertura, tratando sobreposições entre pago e orgânico como hipóteses.
   - **audit-and-optimize** — o loop do advisor: ler achados de auditoria/sinais →
     explicar → rascunhar a correção como changeset → aplicar com segurança.
   - **automations** — o motor de regras: sugestões, templates e regras que propõem

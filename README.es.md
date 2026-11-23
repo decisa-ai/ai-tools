@@ -49,6 +49,8 @@ Eso te da, en un solo paso:
     conversión y los pasos de verificación que prueban que los datos están fluyendo.
   - **signals-diagnostics** — triaje de solo lectura cuando el rastreo parece roto:
     aísla si los eventos no llegan, no están mapeados o no se están entregando.
+  - **search-console** — lectura de los datos de búsqueda orgánica de Google con los
+    límites de cobertura, tratando los cruces entre pago y orgánico como hipótesis.
   - **audit-and-optimize** — el bucle del advisor: leer hallazgos de auditoría/señales
     → explicar → redactar la corrección como changeset → aplicar con seguridad.
   - **automations** — el motor de reglas: sugerencias, plantillas y reglas que

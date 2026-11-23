@@ -56,6 +56,7 @@ one based on what you're doing, from its `description`. Start with
 | `campaign-launch` | Build a Google/Meta/TikTok campaign top-down; spend on only via the changeset flow. |
 | `attribution-setup` | UTM links, pixel, event mappings, conversion triggers, and the verification steps. |
 | `signals-diagnostics` | Read-only triage when tracking looks broken. |
+| `search-console` | Read organic Google Search data with coverage caveats. |
 | `audit-and-optimize` | The advisor loop: read findings/signals → explain → draft the fix → apply. |
 | `automations` | The rules engine: suggestions, templates, rules that propose drafts (never spend autonomously). |
 | `funnels` | Build and diagnose conversion funnels; find where users drop off. |

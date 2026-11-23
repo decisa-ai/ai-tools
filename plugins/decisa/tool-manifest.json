@@ -409,6 +409,10 @@
             "capabilities": []
         },
         {
+            "name": "disconnect_search_console",
+            "capabilities": []
+        },
+        {
             "name": "dismiss_automation_suggestion",
             "capabilities": [
                 "automations"
@@ -705,6 +709,12 @@
             ]
         },
         {
+            "name": "get_search_console_summary",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "get_signals_health",
             "capabilities": [
                 "attribution"
@@ -735,6 +745,12 @@
         {
             "name": "link_ad_account",
             "capabilities": []
+        },
+        {
+            "name": "link_search_console_property",
+            "capabilities": [
+                "campaign_management"
+            ]
         },
         {
             "name": "list_ad_account_metrics",
@@ -770,6 +786,12 @@
             "name": "list_automation_suggestions",
             "capabilities": [
                 "automations"
+            ]
+        },
+        {
+            "name": "list_available_search_console_properties",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -942,6 +964,24 @@
             "name": "list_rule_templates",
             "capabilities": [
                 "automations"
+            ]
+        },
+        {
+            "name": "list_search_console_pages",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_search_console_properties",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_search_console_queries",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -1241,6 +1281,12 @@
             ]
         },
         {
+            "name": "sync_search_console_property",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "test_connection",
             "capabilities": []
         },
@@ -1252,6 +1298,10 @@
         },
         {
             "name": "unlink_ad_account",
+            "capabilities": []
+        },
+        {
+            "name": "unlink_search_console_property",
             "capabilities": []
         },
         {
@@ -1447,5 +1497,5 @@
             ]
         }
     ],
-    "count": 250
+    "count": 259
 }

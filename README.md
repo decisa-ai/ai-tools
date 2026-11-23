@@ -45,6 +45,8 @@ That gives you, in one step:
     and the verification steps that prove data is flowing.
   - **signals-diagnostics** — read-only triage when tracking looks broken: isolate
     whether events aren't arriving, are unmapped, or aren't being delivered.
+  - **search-console** — read organic Google Search data with coverage caveats,
+    and treat paid and organic overlaps as hypotheses.
   - **audit-and-optimize** — the advisor loop: read audit findings/signals →
     explain → draft the fix as a changeset → apply safely.
   - **automations** — the rules engine: suggestions, templates, and rules that
