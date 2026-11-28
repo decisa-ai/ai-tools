@@ -11,6 +11,12 @@
             "capabilities": []
         },
         {
+            "name": "activate_openai_ad_account",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "add_google_keywords",
             "capabilities": [
                 "campaign_management"
@@ -36,6 +42,12 @@
         },
         {
             "name": "add_meta_catalog_product",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "add_openai_custom_audience_members",
             "capabilities": [
                 "campaign_management"
             ]
@@ -83,6 +95,18 @@
             ]
         },
         {
+            "name": "archive_openai_custom_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "archive_openai_product_feed",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "archive_workspace",
             "capabilities": []
         },
@@ -96,6 +120,12 @@
             "name": "bulk_delete_conversion_triggers",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "cancel_openai_custom_audience_operation",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -313,7 +343,37 @@
             ]
         },
         {
+            "name": "create_openai_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_openai_ad_group",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "create_openai_campaign",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_openai_custom_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_openai_product_feed",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_openai_spend_limit_window",
             "capabilities": [
                 "campaign_management"
             ]
@@ -390,6 +450,24 @@
         },
         {
             "name": "delete_google_email_report",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "delete_openai_daily_spend_limit",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "delete_openai_lead_sync_subscription",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "delete_openai_spend_limit_window",
             "capabilities": [
                 "campaign_management"
             ]
@@ -709,6 +787,48 @@
             ]
         },
         {
+            "name": "get_openai_custom_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_openai_custom_audience_operation",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_openai_feed_sftp_status",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_openai_insights",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_openai_landing_page_crawl",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_openai_lead_sync_subscription",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_openai_product_feed_settings",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "get_recommendation_acceptance",
             "capabilities": []
         },
@@ -945,6 +1065,48 @@
             "capabilities": []
         },
         {
+            "name": "list_openai_audit_logs",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_custom_audience_operations",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_custom_audiences",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_feed_uploads",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_lead_sync_subscriptions",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_product_feeds",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_spend_limits",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_pixel_events",
             "capabilities": [
                 "attribution"
@@ -987,6 +1149,12 @@
             "capabilities": []
         },
         {
+            "name": "merge_openai_custom_audiences",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "pause_ad",
             "capabilities": [
                 "campaign_management"
@@ -1011,6 +1179,12 @@
             ]
         },
         {
+            "name": "pause_openai_ad_account",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "preview_attribution_recalculation",
             "capabilities": [
                 "attribution"
@@ -1023,6 +1197,12 @@
             ]
         },
         {
+            "name": "preview_openai_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "publish_meta_lead_gen_form",
             "capabilities": [
                 "campaign_management"
@@ -1030,6 +1210,12 @@
         },
         {
             "name": "query_google_ads_api_docs",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "query_openai_feed_products",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1075,6 +1261,12 @@
             ]
         },
         {
+            "name": "remove_openai_custom_audience_members",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "rename_funnel",
             "capabilities": [
                 "attribution"
@@ -1095,6 +1287,12 @@
         {
             "name": "restore_workspace",
             "capabilities": []
+        },
+        {
+            "name": "resume_openai_custom_audience_operation",
+            "capabilities": [
+                "campaign_management"
+            ]
         },
         {
             "name": "retry_conversion_delivery",
@@ -1165,6 +1363,12 @@
             ]
         },
         {
+            "name": "search_openai_geo_locations",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "seed_funnel",
             "capabilities": [
                 "attribution"
@@ -1230,6 +1434,12 @@
         },
         {
             "name": "set_google_language_targeting",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "set_openai_daily_spend_limit",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1407,6 +1617,42 @@
             ]
         },
         {
+            "name": "update_openai_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_openai_ad_group",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_openai_campaign",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_openai_feed_products",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_openai_product_feed_settings",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_openai_spend_limit_window",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "update_pixel",
             "capabilities": [
                 "attribution"
@@ -1465,5 +1711,5 @@
             ]
         }
     ],
-    "count": 253
+    "count": 294
 }
