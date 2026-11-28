@@ -51,6 +51,23 @@ translate each platform faithfully with strong defaults — not to flatten them.
   the draft is refused without it), all created PAUSED. Budget lives on the campaign
   only. Bidding: `clicks` (default; no `max_bid` = automatic), `conversions`
   (needs a ChatGPT Ads conversion event) or `impressions` (needs a CPM `max_bid`).
+- Geo targeting: find market / region ids with `search_openai_geo_locations`;
+  audiences come from `list_openai_custom_audiences` (create an exclusion list
+  with `create_openai_custom_audience` + `add_openai_custom_audience_members`).
+- Grow or fix what exists without relaunching: `create_openai_ad_group` (new
+  ad group, PAUSED) and `create_openai_ad` (new chat card, PAUSED, image
+  required) inside an existing campaign; `update_openai_campaign` (name, dates,
+  targeting), `update_openai_ad_group` (bidding, product set) and
+  `update_openai_ad` (headline, body, landing page, image — sends the card back
+  to review). Check a card with `preview_openai_ad`, and if it is rejected or not
+  serving read `get_openai_landing_page_crawl`. ChatGPT Ads ad groups have no
+  budget or targeting: change those on the campaign.
+- Account-wide control: `pause_openai_ad_account` / `activate_openai_ad_account`,
+  and spending ceilings with `list_openai_spend_limits` →
+  `set_openai_daily_spend_limit` or `create_openai_spend_limit_window` (postpaid
+  invoice accounts only; amounts in micros). Product ads use a feed:
+  `list_openai_product_feeds`, `query_openai_feed_products`,
+  `update_openai_feed_products` (prices in MINOR units, 8999 = 89.99).
 - To remove a ChatGPT Ads campaign, ad group or ad for good (e.g. an orphaned,
   half-created launch), use `archive_campaign` / `archive_ad_group` / `archive_ad`.
   Archiving is irreversible — follow the changeset-safety skill and confirm with the

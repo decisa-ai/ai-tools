@@ -30,7 +30,14 @@ just under-tracked. This is all read-only; no changeset needed.
    `list_clicks` to inspect the raw stream.
 5. **Trace a journey end-to-end** — `get_visitor_timeline` to follow one visitor
    across touchpoints when attribution looks wrong for a specific case.
-6. **Where in the path do they drop?** — `get_campaign_funnel` / funnel stats to see
+6. **ChatGPT Ads below the campaign row** — `get_openai_insights` reads live
+   delivery for the account, a campaign, an ad group or an ad (by day or as a
+   total, grouped down to the ad). Spend, CPC and CPM settle later than
+   impressions and clicks, so the newest day can show clicks with 0 spend: that
+   is reporting lag, not free traffic — re-check after the next sync before
+   concluding anything. `list_openai_audit_logs` shows changes made in ChatGPT
+   Ads itself when numbers moved for no visible reason.
+7. **Where in the path do they drop?** — `get_campaign_funnel` / funnel stats to see
    whether the loss is upstream (no clicks), midstream (no add-to-cart), or at
    purchase.
 

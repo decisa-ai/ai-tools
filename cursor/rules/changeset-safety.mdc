@@ -57,6 +57,30 @@ on ChatGPT Ads ad accounts today; other platforms refuse it (pause there instead
   `pause_ad_group` or `pause_ad` — those are reversible.
 - Never try to "delete" through `create_changeset` with a delete item on a
   campaign update: Decisa refuses it and points to the archive tools.
+- The same applies to `archive_openai_custom_audience` and
+  `archive_openai_product_feed`: irreversible, confirm first.
+
+## Account-wide ChatGPT Ads changes
+
+These target the whole ChatGPT Ads account, not one campaign, and still go
+through the same draft → approve → apply flow:
+
+- `pause_openai_ad_account` stops delivery on EVERY campaign — say so plainly.
+  `activate_openai_ad_account` reverses it (it does not re-enable paused
+  campaigns).
+- Spending ceilings: read `list_openai_spend_limits` first, then
+  `set_openai_daily_spend_limit`, `delete_openai_daily_spend_limit`,
+  `create_openai_spend_limit_window`, `update_openai_spend_limit_window`,
+  `delete_openai_spend_limit_window`. Amounts are micros. The daily-limit draft
+  is pinned to the configuration it read; if someone changes the limits before
+  it is applied, the apply fails instead of overwriting — re-draft it.
+- Audience members (`add_openai_custom_audience_members` /
+  `remove_openai_custom_audience_members`) are personal data: Decisa hashes
+  them before storing or sending, and the draft shows only counts. Never paste
+  the raw list back to the user or into other tools. The only actions that run
+  without a draft are `cancel_openai_custom_audience_operation` and
+  `resume_openai_custom_audience_operation`, which only stop or continue a
+  membership change that was already approved.
 
 ## Rules for an agent operating this flow
 
