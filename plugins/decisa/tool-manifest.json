@@ -59,6 +59,24 @@
             ]
         },
         {
+            "name": "archive_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "archive_ad_group",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "archive_campaign",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "archive_funnel",
             "capabilities": [
                 "attribution"
@@ -1447,5 +1465,5 @@
             ]
         }
     ],
-    "count": 250
+    "count": 253
 }
