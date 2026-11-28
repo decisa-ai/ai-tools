@@ -52,3 +52,6 @@ max_bid
 image_url
 openai
 chatgpt
+
+# create_pixel arguments
+external_id
