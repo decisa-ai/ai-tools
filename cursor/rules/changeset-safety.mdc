@@ -1,5 +1,5 @@
 ---
-description: Use this whenever a Decisa task would change money or live ad-platform state — budgets, bids, pausing/enabling campaigns or ads, keywords, creatives, bulk edits. Explains the changeset lifecycle (propose → review → approve → apply → audit), single vs bulk changesets, and the rule that every spend-affecting change is previewed and approved before it touches the platform. Read decisa-orientation first.
+description: Use this whenever a Decisa task would change money or live ad-platform state — budgets, bids, pausing/enabling campaigns or ads, archiving ChatGPT Ads entities (irreversible), keywords, creatives, bulk edits. Explains the changeset lifecycle (propose → review → approve → apply → audit), single vs bulk changesets, and the rule that every spend-affecting change is previewed and approved before it touches the platform. Read decisa-orientation first.
 globs:
 alwaysApply: false
 ---
@@ -42,6 +42,22 @@ Applying is idempotent (keyed), so a retry never double-charges or double-writes
    - `apply_changeset` — kicks off async application. Then re-read with
      `get_changeset` to confirm `APPLIED` and inspect any per-item `FAILED` results.
 
+## Irreversible: archiving (ChatGPT Ads only)
+
+ChatGPT Ads has no delete — **archive is the removal, and it cannot be undone**:
+an archived campaign, ad group or ad never serves again. Decisa supports it only
+on ChatGPT Ads ad accounts today; other platforms refuse it (pause there instead).
+
+- `archive_campaign`, `archive_ad_group`, `archive_ad` — each drafts an archive of
+  one entity. Get the id from `list_campaigns` / `list_campaign_structure` first and
+  confirm the platform is ChatGPT Ads.
+- The draft is marked irreversible. Before `submit_changeset` → `approve_changeset`
+  → `apply_changeset`, tell the user in plain words that it cannot be undone and
+  wait for a clear yes. If they only want to stop spend, use `pause_campaign`,
+  `pause_ad_group` or `pause_ad` — those are reversible.
+- Never try to "delete" through `create_changeset` with a delete item on a
+  campaign update: Decisa refuses it and points to the archive tools.
+
 ## Rules for an agent operating this flow
 
 - **Always preview before approving or applying.** Call `get_changeset` and present
@@ -53,8 +69,10 @@ Applying is idempotent (keyed), so a retry never double-charges or double-writes
   when items inside it failed.
 - **Prefer bulk for related edits** so the user reviews and approves one coherent
   unit instead of many scattered changes.
-- **It's reversible — say so.** Reassure the user that an applied changeset can be
-  rolled back, but treat that as a safety net, not a license to skip review.
+- **Most changes are reversible — say so, except archives.** Pauses, budgets and
+  bids can be undone with a new change, but treat that as a safety net, not a
+  license to skip review. An archive (above) can never be undone: say so before
+  the user approves it.
 
 ## What this is NOT for
 

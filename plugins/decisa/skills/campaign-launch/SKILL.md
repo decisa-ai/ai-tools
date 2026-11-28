@@ -51,6 +51,10 @@ translate each platform faithfully with strong defaults — not to flatten them.
   the draft is refused without it), all created PAUSED. Budget lives on the campaign
   only. Bidding: `clicks` (default; no `max_bid` = automatic), `conversions`
   (needs a ChatGPT Ads conversion event) or `impressions` (needs a CPM `max_bid`).
+- To remove a ChatGPT Ads campaign, ad group or ad for good (e.g. an orphaned,
+  half-created launch), use `archive_campaign` / `archive_ad_group` / `archive_ad`.
+  Archiving is irreversible — follow the changeset-safety skill and confirm with the
+  user first; to stop spend temporarily, pause instead.
 - Tracking: `get_recommended_tracking_template` with platform `openai`. Paid
   clicks use `utm_source=openai` — never `chatgpt`, which is organic ChatGPT
   traffic.
