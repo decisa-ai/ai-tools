@@ -1071,6 +1071,18 @@
             ]
         },
         {
+            "name": "list_openai_conversion_events",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_openai_conversion_pixels",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_openai_custom_audience_operations",
             "capabilities": [
                 "campaign_management"
@@ -1200,6 +1212,12 @@
             "name": "preview_openai_ad",
             "capabilities": [
                 "campaign_management"
+            ]
+        },
+        {
+            "name": "provision_openai_pixel_key",
+            "capabilities": [
+                "attribution"
             ]
         },
         {
@@ -1711,5 +1729,5 @@
             ]
         }
     ],
-    "count": 294
+    "count": 297
 }

@@ -55,3 +55,4 @@ chatgpt
 
 # create_pixel arguments
 external_id
+pixel_id

@@ -23,12 +23,17 @@ webhook **self-activates** `attribution_enabled` — there is no manual toggle.
 2. **Install the pixel.** `create_pixel` provisions the first-party tracker; embed
    it on the site. `set_pixel_focus` to make a pixel the active one for the session.
    For **ChatGPT Ads** (platform `openai`), pass only the name and the Pixel ID
-   (`external_id`, from ChatGPT Ads Manager → Conversions). **Never ask for, or
-   pass, its Conversions API key**: Decisa refuses it on the agent tools, and the
-   user pastes it in Decisa (Attribution → Pixels → the pixel → Edit pixel →
-   access token). `get_signals_health` shows the pixel not ready until the key is
-   there. No event mapping is needed for ChatGPT Ads: signup, trial start,
-   subscription start and sale go out as its standard events.
+   (`external_id`, the `pixel_id` from `list_openai_conversion_pixels`). **Never
+   ask for, or pass, its Conversions API key**: Decisa refuses it on the agent
+   tools. Instead call `provision_openai_pixel_key` with the pixel and the linked
+   ChatGPT Ads ad account: Decisa creates the key through that connection and
+   stores it, and nobody sees it. It takes effect at once (no changeset) and
+   creates a key on ChatGPT Ads, so confirm with the user first. A user may also
+   paste a key in Decisa (Attribution → Pixels → the pixel → Edit pixel → access
+   token). `get_signals_health` shows the pixel not ready until the key is there;
+   `list_openai_conversion_events` shows what ChatGPT Ads received. No event
+   mapping is needed for ChatGPT Ads: signup, trial start, subscription start and
+   sale go out as its standard events.
 3. **Map pixel events.** `create_pixel_event_mapping` tells Decisa how site events
    (view, add-to-cart, purchase) map to canonical events. Adjust with
    `update_pixel_event_mapping` / `delete_pixel_event_mapping`.
