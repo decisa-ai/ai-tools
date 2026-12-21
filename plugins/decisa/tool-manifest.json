@@ -219,6 +219,12 @@
             ]
         },
         {
+            "name": "create_google_experiment",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "create_google_pmax_campaign",
             "capabilities": [
                 "campaign_management"
@@ -569,6 +575,12 @@
             ]
         },
         {
+            "name": "end_google_experiment",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "execute_safe_google_gaql_query",
             "capabilities": [
                 "campaign_management"
@@ -686,6 +698,12 @@
         },
         {
             "name": "get_google_device_performance",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_google_experiment_results",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1001,6 +1019,12 @@
             ]
         },
         {
+            "name": "list_google_experiments",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_google_invoices",
             "capabilities": [
                 "campaign_management"
@@ -1210,6 +1234,12 @@
         },
         {
             "name": "preview_openai_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "promote_google_experiment",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1729,5 +1759,5 @@
             ]
         }
     ],
-    "count": 297
+    "count": 302
 }

@@ -1,5 +1,5 @@
 ---
-description: Use this when a user wants to improve account performance — "audit my account", "what should I fix", "where am I wasting spend", acting on Decisa's audit findings or recommendations. Gives the advisor loop: read findings/signals → explain → draft the fix as a changeset → apply safely. Read decisa-orientation and changeset-safety first.
+description: Use this when a user wants to improve account performance — "audit my account", "what should I fix", "where am I wasting spend", "which landing page converts better" (A/B test), acting on Decisa's audit findings or recommendations. Gives the advisor loop: read findings/signals → explain → draft the fix as a changeset → apply safely. Read decisa-orientation and changeset-safety first.
 globs:
 alwaysApply: false
 ---
@@ -47,6 +47,24 @@ flow (see `changeset-safety`). Typical fixes:
 Then `get_changeset` → show the user the diff + estimated spend impact →
 `submit_changeset` → `approve_changeset` → `apply_changeset`. Re-read with
 `get_changeset` to confirm `APPLIED` and surface any per-item `FAILED`.
+
+## Testing a landing page (Google Search)
+
+When the user asks which page converts better, run a real split instead of adding a
+second ad: Google favours one ad in an ad group rather than splitting evenly.
+
+1. `create_google_experiment` — the page in use now, the page to test, optional ad
+   groups. Defaults: 50/50, starts in 3 days (Google reviews the copied ads first),
+   runs 4 weeks. The split covers the whole campaign; only ads on the current page
+   change, and sitelinks keep their own URLs.
+2. Review and apply it through the changeset flow, like any other draft.
+3. `get_google_experiment_results` — call a winner only when the verdict names one.
+   "No clear winner" and "not enough data" mean keep it running. Each side is its own
+   campaign, so `get_campaign_roas` can compare the revenue Decisa tracked
+   (`list_google_experiments` gives both campaign ids).
+4. Finish it: `promote_google_experiment` if the test page won,
+   `end_google_experiment` if the original did. **Neither can be undone** — confirm
+   with the user first.
 
 ## The loop, in one line
 
