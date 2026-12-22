@@ -60,6 +60,12 @@ on ChatGPT Ads ad accounts today; other platforms refuse it (pause there instead
 - The same applies to `archive_openai_custom_audience` and
   `archive_openai_product_feed`: irreversible, confirm first.
 
+## Irreversible: finishing a Google A/B test
+
+`end_google_experiment` stops the test for good and `promote_google_experiment`
+overwrites the original campaign with the test version. Neither can be undone, so
+get the same clear yes before approving.
+
 ## Account-wide ChatGPT Ads changes
 
 These target the whole ChatGPT Ads account, not one campaign, and still go
