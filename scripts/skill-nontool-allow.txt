@@ -56,3 +56,7 @@ chatgpt
 # create_pixel arguments
 external_id
 pixel_id
+
+# Commerce tool arguments (store-profit)
+missing_cost
+overwrite_past
