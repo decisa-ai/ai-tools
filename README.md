@@ -50,6 +50,8 @@ That gives you, in one step:
   - **automations** — the rules engine: suggestions, templates, and rules that
     propose draft changes for review (never spend autonomously).
   - **funnels** — build and diagnose conversion funnels; find where users drop off.
+  - **store-profit** — for marketplace sellers (Shopee): what is left of each sale,
+    which products lose money, and recording product costs.
 
 ### First call, every session
 

@@ -55,6 +55,8 @@ Eso te da, en un solo paso:
     proponen cambios en borrador para revisión (nunca gastan de forma autónoma).
   - **funnels** — construye y diagnostica embudos de conversión; encuentra dónde
     abandonan los usuarios.
+  - **store-profit** — para quien vende en un marketplace (Shopee): cuánto queda de
+    cada venta, qué productos dan pérdida y el registro del costo de los productos.
 
 ### Primera llamada, cada sesión
 

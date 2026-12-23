@@ -55,6 +55,8 @@ Isso te dá, em um único passo:
     mudanças em rascunho para revisão (nunca gastam de forma autônoma).
   - **funnels** — construa e diagnostique funis de conversão; descubra onde os
     usuários abandonam.
+  - **store-profit** — para quem vende em marketplace (Shopee): quanto sobra de cada
+    venda, quais produtos dão prejuízo e o cadastro do custo dos produtos.
 
 ### Primeira chamada, toda sessão
 

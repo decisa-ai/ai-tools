@@ -867,6 +867,12 @@
             ]
         },
         {
+            "name": "get_store_profit",
+            "capabilities": [
+                "attribution"
+            ]
+        },
+        {
             "name": "get_visitor_timeline",
             "capabilities": [
                 "attribution"
@@ -1158,6 +1164,24 @@
             "name": "list_rule_templates",
             "capabilities": [
                 "automations"
+            ]
+        },
+        {
+            "name": "list_store_orders",
+            "capabilities": [
+                "attribution"
+            ]
+        },
+        {
+            "name": "list_store_product_profit",
+            "capabilities": [
+                "attribution"
+            ]
+        },
+        {
+            "name": "list_stores",
+            "capabilities": [
+                "attribution"
             ]
         },
         {
@@ -1499,6 +1523,12 @@
             ]
         },
         {
+            "name": "set_product_costs",
+            "capabilities": [
+                "attribution"
+            ]
+        },
+        {
             "name": "set_workspace_focus",
             "capabilities": [
                 "attribution"
@@ -1514,6 +1544,12 @@
             "name": "sync_ad_account",
             "capabilities": [
                 "campaign_management"
+            ]
+        },
+        {
+            "name": "sync_store",
+            "capabilities": [
+                "attribution"
             ]
         },
         {
@@ -1759,5 +1795,5 @@
             ]
         }
     ],
-    "count": 302
+    "count": 308
 }

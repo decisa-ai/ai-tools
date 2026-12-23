@@ -59,6 +59,7 @@ one based on what you're doing, from its `description`. Start with
 | `audit-and-optimize` | The advisor loop: read findings/signals → explain → draft the fix → apply. |
 | `automations` | The rules engine: suggestions, templates, rules that propose drafts (never spend autonomously). |
 | `funnels` | Build and diagnose conversion funnels; find where users drop off. |
+| `store-profit` | Marketplace sellers (Shopee): what is left of each sale, which products lose money, recording costs. |
 
 ## First call, every session
 
