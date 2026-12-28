@@ -40,6 +40,12 @@ just under-tracked. This is all read-only; no changeset needed.
 7. **Where in the path do they drop?** — `get_campaign_funnel` / funnel stats to see
    whether the loss is upstream (no clicks), midstream (no add-to-cart), or at
    purchase.
+8. **Apple Ads (App Store ads)** — results there are *installs* counted by Apple,
+   not first-party conversions, and there is no revenue, so ROAS does not apply.
+   Judge a campaign by spend and cost per install: `list_campaign_keywords` shows
+   which keywords spend and which bring installs. An install does not say who
+   signed up or paid. Apple Ads is read-only in Decisa: do not draft changes for it;
+   point the user to Apple Ads instead.
 
 ## Reading the result
 
