@@ -17,6 +17,12 @@
             ]
         },
         {
+            "name": "add_creative_to_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "add_google_keywords",
             "capabilities": [
                 "campaign_management"
@@ -84,6 +90,12 @@
         },
         {
             "name": "archive_campaign",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "archive_creative_audience",
             "capabilities": [
                 "campaign_management"
             ]
@@ -186,6 +198,18 @@
             "name": "create_conversion_trigger",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "create_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_creative_upload_intent",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -455,6 +479,12 @@
             ]
         },
         {
+            "name": "delete_creative_file",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "delete_google_email_report",
             "capabilities": [
                 "campaign_management"
@@ -645,6 +675,12 @@
             ]
         },
         {
+            "name": "get_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "get_decisa_docs",
             "capabilities": []
         },
@@ -770,6 +806,12 @@
         },
         {
             "name": "get_meta_business_assets",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_meta_creative_playback",
             "capabilities": [
                 "campaign_management"
             ]
@@ -995,6 +1037,18 @@
             ]
         },
         {
+            "name": "list_creative_audiences",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_creative_files",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_creative_performance",
             "capabilities": [
                 "campaign_management"
@@ -1197,6 +1251,12 @@
             ]
         },
         {
+            "name": "order_audience_creatives",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "pause_ad",
             "capabilities": [
                 "campaign_management"
@@ -1287,6 +1347,12 @@
             ]
         },
         {
+            "name": "remove_creative_from_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "remove_google_extension",
             "capabilities": [
                 "campaign_management"
@@ -1316,6 +1382,12 @@
         },
         {
             "name": "remove_openai_custom_audience_members",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "rename_creative_file",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1549,6 +1621,12 @@
             ]
         },
         {
+            "name": "update_audience_creative",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "update_automation_rule",
             "capabilities": [
                 "automations"
@@ -1570,6 +1648,12 @@
             "name": "update_conversion_trigger",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "update_creative_audience",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -1765,5 +1849,5 @@
             ]
         }
     ],
-    "count": 303
+    "count": 317
 }
