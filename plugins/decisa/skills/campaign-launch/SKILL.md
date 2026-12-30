@@ -1,7 +1,7 @@
 ---
 name: campaign-launch
-description: Use this when a user wants to create or build out an ad campaign in Decisa on Google, Meta, or TikTok — campaigns, ad groups/ad sets, ads, creatives, keywords, or extensions. Explains the per-platform hierarchy, the order to build it, and the hard rule that anything turning on spend goes through the changeset flow. Read decisa-orientation and changeset-safety first.
-keywords: [campaign, ad, adset, "criar campanha", anúncio, "conjunto de anúncios", orçamento, "google ads", "meta ads", tiktok, lançar]
+description: Use this when a user wants to create or build out an ad campaign in Decisa on Google, Meta, or TikTok — campaigns, ad groups/ad sets, ads, creatives, keywords, or extensions — or to organize ad videos and images by target audience (persona, topic per video, test or sequence). Explains the per-platform hierarchy, the order to build it, and the hard rule that anything turning on spend goes through the changeset flow. Read decisa-orientation and changeset-safety first.
+keywords: [campaign, ad, adset, "criar campanha", anúncio, "conjunto de anúncios", orçamento, "google ads", "meta ads", tiktok, lançar, criativos, vídeos, "público-alvo", persona, "sequência de vídeos"]
 ---
 
 # Campaign launch
@@ -75,6 +75,55 @@ translate each platform faithfully with strong defaults — not to flatten them.
 - Tracking: `get_recommended_tracking_template` with platform `openai`. Paid
   clicks use `utm_source=openai` — never `chatgpt`, which is organic ChatGPT
   traffic.
+
+## Organize creatives by target audience
+
+Decisa keeps image and video files itself, in one folder per target audience. Use it
+when the user talks about who an ad is for, or has several videos to sort out. It
+works without a Meta account.
+
+An audience here is a folder that describes a person. It is **not** a targeting
+audience on the ad network, such as one from `create_meta_custom_audience`.
+
+1. **Look first** — `list_creative_audiences`, then `get_creative_audience` for the
+   persona, the creatives in order and what each one talks about. Read it before you
+   write a new script, so you don't repeat a topic.
+2. **One folder per audience** — `create_creative_audience` with a name and a
+   description of the person: who they are, what they want, what bothers them. Ask
+   the user; don't invent the persona. Refine it with `update_creative_audience`.
+3. **Bring in the files** — `create_creative_upload_intent` for a file on the user's
+   machine: confirm the exact file, then run the command it returns. For a file
+   Decisa already keeps, `list_creative_files` → `add_creative_to_audience`. The same
+   file can be in several audiences.
+4. **One topic per video** — say in a few words what it talks about, such as the
+   objection it answers. Set it when adding the file, or later with
+   `update_audience_creative`.
+5. **Choose how the folder is used** (the mode of the audience):
+   - **test** (default): try several creatives and keep the best. The folder does not
+     run the test or pick a winner. Judge by the results of the real ads, for example
+     with `list_creative_performance`; with no ads running there is no winner yet.
+   - **sequence**: each video answers the next objection. Set the order with
+     `order_audience_creatives`, sending every item id exactly once.
+
+**The sequence is only a plan.** Decisa does not build it on the ad network, and no
+network enforces the order. Say so whenever you set or show one.
+
+Nothing here creates an ad, sends a file to an ad network or spends money. To
+advertise with a video on Meta, upload it to the ad account (see the Meta hierarchy
+above) and build the ad as usual.
+
+These changes apply at once, with no changeset to review:
+- `remove_creative_from_audience` keeps the file. `rename_creative_file` only changes
+  its name.
+- `archive_creative_audience` keeps the files, but no tool brings the folder back.
+  Confirm first.
+- `delete_creative_file` is permanent. Confirm the exact file. It is refused while an
+  audience still uses the file.
+
+To watch a file that is already in a Meta ad account, use
+`list_meta_creative_library` → `get_meta_creative_playback`. The links to files are
+temporary: share them now, don't save them. If there is no video link, offer the
+Facebook link it returns.
 
 ## Order of operations
 
