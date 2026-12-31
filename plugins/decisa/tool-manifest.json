@@ -207,6 +207,12 @@
             ]
         },
         {
+            "name": "create_creative_test",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "create_creative_upload_intent",
             "capabilities": [
                 "campaign_management"
@@ -455,6 +461,10 @@
             "capabilities": []
         },
         {
+            "name": "create_workspace_api_key",
+            "capabilities": []
+        },
+        {
             "name": "delete_app",
             "capabilities": [
                 "attribution"
@@ -480,6 +490,12 @@
         },
         {
             "name": "delete_creative_file",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "delete_creative_test",
             "capabilities": [
                 "campaign_management"
             ]
@@ -629,6 +645,12 @@
             ]
         },
         {
+            "name": "finish_creative_test",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "generate_connection_link",
             "capabilities": []
         },
@@ -676,6 +698,18 @@
         },
         {
             "name": "get_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_creative_split_test_plan",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_creative_test",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1050,6 +1084,18 @@
         },
         {
             "name": "list_creative_performance",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_creative_test_ads",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "list_creative_tests",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1453,6 +1499,12 @@
             ]
         },
         {
+            "name": "save_creative_test_learning",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "search_meta_ads_library",
             "capabilities": [
                 "campaign_management"
@@ -1580,6 +1632,12 @@
             "name": "set_workspace_focus",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "start_creative_test",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -1849,5 +1907,5 @@
             ]
         }
     ],
-    "count": 317
+    "count": 327
 }

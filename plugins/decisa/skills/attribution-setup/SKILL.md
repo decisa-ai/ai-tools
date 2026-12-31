@@ -1,7 +1,7 @@
 ---
 name: attribution-setup
-description: Use this when a user wants to start tracking conversions in Decisa, set up or verify attribution — UTM links, the first-party pixel, pixel event mappings, conversion triggers, or checkout webhooks. Gives the setup order and the verification steps that prove data is actually flowing. Read decisa-orientation first.
-keywords: [attribution, utm, pixel, tracking, webhook, conversion, atribuição, rastreamento, conversão, "instalar pixel", kiwify, hotmart]
+description: Use this when a user wants to start tracking conversions in Decisa, set up or verify attribution — UTM links, the first-party pixel, pixel event mappings, conversion triggers, or checkout webhooks — or asks for their Decisa API key or environment variables. Gives the setup order and the verification steps that prove data is actually flowing. Read decisa-orientation first.
+keywords: [attribution, utm, pixel, tracking, webhook, conversion, atribuição, rastreamento, conversão, "instalar pixel", kiwify, hotmart, "api key", chave, "variáveis de ambiente", DECISA_API_KEY]
 ---
 
 # Attribution setup
@@ -23,7 +23,7 @@ webhook **self-activates** `attribution_enabled` — there is no manual toggle.
    are appended by the ad platform's own auto-tagging, and Google has no `{gclid}`
    ValueTrack macro — so no final URL suffix can substitute for the account
    setting. Full UTM tagging with auto-tagging OFF looks perfect and loses every
-   click ID. On Google, verify with `get_google_tracking_blockers` (step 7).
+   click ID. On Google, verify with `get_google_tracking_blockers` (step 8).
 2. **Install the pixel.** `create_pixel` provisions the first-party tracker; embed
    it on the site. `set_pixel_focus` to make a pixel the active one for the session.
    For **ChatGPT Ads** (platform `openai`), pass only the name and the Pixel ID
@@ -43,14 +43,27 @@ webhook **self-activates** `attribution_enabled` — there is no manual toggle.
    `update_pixel_event_mapping` / `delete_pixel_event_mapping`.
 4. **Define what counts as a conversion.** `create_conversion_trigger` (group them
    with `create_trigger_group`) sets the rules that turn raw events into conversions.
-5. **Connect checkout webhooks** for server-side purchase truth. Decisa handles the
+5. **Give the app its keys.** When the app sends sales or events from its server, or
+   the user asks where to get their Decisa keys, call `create_workspace_api_key`. Do
+   not explain how to do it in the dashboard. Pick the name yourself and keep the
+   default scopes. Then finish the job:
+   - If you can edit the app's environment (a git-ignored `.env`, or its hosting),
+     set the variables there. Restarting or redeploying a live app needs the user's OK.
+   - Otherwise reply with `env_block` in a code block, so the user gets a copy button,
+     plus one line on where to paste it.
+
+   Leave out variables the app already has. Never commit the key or put it in browser
+   code. The key is shown only once: if it is lost, create another and remove the old
+   one with `revoke_workspace_api_key`. `list_workspace_api_keys` shows `last_used_at`
+   once the app is sending.
+6. **Connect checkout webhooks** for server-side purchase truth. Decisa handles the
    major brands directly (Shopify, Stripe) plus the Brazilian info-product ecosystem
    (Kiwify, Hotmart, Cakto, Eduzz, Monetizze, Yampi, NuvemShop), with a config-driven
    generic mapper for the long tail of "-Pay" gateways. Secret rotation:
    `rotate_inbound_webhook_secret`.
-6. **Set the model.** `get_attribution_config` / `set_attribution_config` controls
+7. **Set the model.** `get_attribution_config` / `set_attribution_config` controls
    the attribution model (e.g. last-click) and windows.
-7. **Google only — confirm the account can be measured at all.**
+8. **Google only — confirm the account can be measured at all.**
    `get_google_tracking_blockers` checks the three account-level gates no report
    covers: auto-tagging (OFF = every paid click permanently loses its `gclid`),
    conversion tracking status, and the customer data terms that gate enhanced
