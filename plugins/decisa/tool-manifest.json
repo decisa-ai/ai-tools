@@ -153,6 +153,12 @@
             ]
         },
         {
+            "name": "connect_meta_pixel",
+            "capabilities": [
+                "attribution"
+            ]
+        },
+        {
             "name": "copy_conversion_triggers",
             "capabilities": [
                 "attribution"
@@ -1907,5 +1913,5 @@
             ]
         }
     ],
-    "count": 327
+    "count": 328
 }

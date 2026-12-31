@@ -26,6 +26,14 @@ webhook **self-activates** `attribution_enabled` — there is no manual toggle.
    click ID. On Google, verify with `get_google_tracking_blockers` (step 8).
 2. **Install the pixel.** `create_pixel` provisions the first-party tracker; embed
    it on the site. `set_pixel_focus` to make a pixel the active one for the session.
+   For **Meta**, pass only the name and the Pixel ID (`external_id`), then call
+   `connect_meta_pixel`: conversions go out through the connected Meta login, so there
+   is no token to find or paste. Do not walk the user through Events Manager. If it
+   answers `META_NOT_CONNECTED` or `PIXEL_NOT_ACCESSIBLE`, call
+   `generate_connection_link`, send the user that one link, then call it again. Before
+   saying it works, confirm that a real event was delivered (`list_conversions`). If
+   Meta refuses it, the user can paste a token on the pixel in Decisa, and that token
+   takes priority.
    For **ChatGPT Ads** (platform `openai`), pass only the name and the Pixel ID
    (`external_id`, the `pixel_id` from `list_openai_conversion_pixels`). **Never
    ask for, or pass, its Conversions API key**: Decisa refuses it on the agent
