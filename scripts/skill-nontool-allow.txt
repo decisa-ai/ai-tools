@@ -77,3 +77,8 @@ test_id
 asset_type
 logo
 replace_existing
+ad_id
+ad_needed
+reading
+strong
+weak
