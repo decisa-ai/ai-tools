@@ -1453,6 +1453,12 @@
             ]
         },
         {
+            "name": "replace_creative_test_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "reseed_funnel",
             "capabilities": [
                 "attribution"
@@ -1921,5 +1927,5 @@
             ]
         }
     ],
-    "count": 329
+    "count": 330
 }
