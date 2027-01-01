@@ -80,28 +80,52 @@ again when it is done.
 4. **One topic per creative** — say in a few words what it talks about, such as the
    objection it answers. Set it when adding the file, or later with
    `update_audience_creative`.
-5. **Choose how the folder is used** (the mode of the audience):
+5. **Let the user pick one of three paths**, explained in one plain sentence each:
+   find the best one (test), tell it in order (sequence), or a sequence where one or
+   more steps are tested too. The first is the mode `test`; the other two are `sequence`.
    - **test** (default): compare creatives and keep the best. Plan it with
      `create_creative_test`: say what each one is and let the user choose which go in,
-     from any audience, even one already in another test. Then create one ad per
-     creative, link them with `start_creative_test`, follow with `get_creative_test`
+     from any audience, even one already in another test. Take as many versions as
+     the user wants; past 4, say in plain words that they share the budget and the
+     answer takes longer, and let the user decide. Then make the ads (see "From the
+     folder to the campaign"), link them with `start_creative_test`, follow with `get_creative_test`
      and close with `finish_creative_test`. Nothing is decided before 7 full days.
      If one has a small mistake (a word, a price), do not restart: create the corrected
-     ad in the same ad set, then record the swap with `replace_creative_test_piece`. It
+     ad in the same ad set, paused, with `copy_meta_ad_with_creative`, then record the swap with `replace_creative_test_piece`. It
      keeps its letter, the old numbers stay apart and that version needs 7 days again.
      The swap turns no ad on or off; do that only with the user's yes.
      For a conclusive answer, have Meta split the audience: see
      `get_creative_split_test_plan`.
    - **sequence**: each creative answers the next objection. Set the order with
-     `order_audience_creatives`, sending every item id exactly once.
+     `order_audience_creatives`, sending every item id exactly once: `item_ids` for one
+     creative per step, or `steps` when a step has versions that compete (version A
+     first). Plan the test of that step with `create_creative_test` and its `step_id`
+     from `get_creative_audience`. Compare only versions of the same step. The winner
+     becomes version A of the next test of that step; the other steps go on.
 
 **The sequence is a plan until you build the ads.** No network enforces the order. On
 Meta you can get close: one ad set per stage, with audiences of increasing age (such
 as 7, 14 and 30 days) that leave out the earlier stage. Show the audiences, texts and
 budget first, create everything PAUSED, and turn it on only after a clear yes.
 
-Except for `send_creative_to_meta`, which only copies the file to the ad account,
-nothing here reaches an ad network. None of it creates an ad or spends money.
+### From the folder to the campaign (Meta)
+
+1. **Check what is missing** with `get_meta_business_assets`: a Facebook page, and a
+   pixel unless the goal is only a visit. If one is missing, say which and how to get
+   it in plain words. The creatives stay ready.
+2. **`create_campaign_from_creatives`** makes one campaign with one ad per creative,
+   each named exactly like its file, all PAUSED. One group per test, or one per step of
+   the sequence, each with its own daily budget. Pass the `test_id` of each planned
+   test, so its ads are linked to it. Before it, show the link, text, country, ages and
+   the total per day. It targets whole countries: for one city, adjust the ad set
+   before turning on. Conversation goals are not supported here.
+3. Send it as in `changeset-safety` and read `get_changeset` until it is applied. If it
+   failed halfway, apply the same changeset again: it goes on from where it stopped.
+4. **Turning on is a second yes.** Say how much it will spend per day, and only after
+   a clear yes to that amount use `turn_on_meta_ads`, then `start_creative_test`.
+
+Apart from that and `send_creative_to_meta`, which only copies the file to the ad
+account, nothing in the folders reaches an ad network or spends money.
 
 These changes apply at once, with no changeset to review:
 - `remove_creative_from_audience` keeps the file. `rename_creative_file` only changes
