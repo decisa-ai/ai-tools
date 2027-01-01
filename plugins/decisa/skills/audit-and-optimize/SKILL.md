@@ -21,6 +21,11 @@ Pull from whichever signal fits the question:
 - **Performance lenses** — `get_google_search_terms` (wasted queries),
   `get_google_auction_insights` (competitive pressure), and the ROAS truth
   (`get_campaign_roas`, `get_roas_discrepancy`), plus `get_meta_insights`.
+- **Payback** — `get_payback_report`: how many months of full-price subscription revenue
+  each network, campaign or ad needs to pay for itself, actual and projected. Recent
+  days always look worse in the actual figures, because most trials have not decided yet: read
+  the projected ones for them. Never call an ad good or bad while the row says `too_early`,
+  and never read a missing payback as zero.
 
 ## 2. Explain before acting
 

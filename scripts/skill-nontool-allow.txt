@@ -82,3 +82,6 @@ ad_needed
 reading
 strong
 weak
+
+# Payback report flag (get_payback_report)
+too_early
