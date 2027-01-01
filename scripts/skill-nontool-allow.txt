@@ -57,6 +57,10 @@ chatgpt
 external_id
 pixel_id
 
+# create_workspace_api_key / list_workspace_api_keys result fields
+env_block
+last_used_at
+
 # creatives: arguments and answer fields
 cards
 image_hash

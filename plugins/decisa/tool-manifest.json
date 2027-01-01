@@ -153,6 +153,12 @@
             ]
         },
         {
+            "name": "connect_meta_pixel",
+            "capabilities": [
+                "attribution"
+            ]
+        },
+        {
             "name": "copy_conversion_triggers",
             "capabilities": [
                 "attribution"
@@ -476,6 +482,10 @@
         },
         {
             "name": "create_workspace",
+            "capabilities": []
+        },
+        {
+            "name": "create_workspace_api_key",
             "capabilities": []
         },
         {
@@ -1951,5 +1961,5 @@
             ]
         }
     ],
-    "count": 334
+    "count": 336
 }

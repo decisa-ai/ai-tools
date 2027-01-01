@@ -1,5 +1,5 @@
 ---
-description: Use this when a user wants to start tracking conversions in Decisa, set up or verify attribution — UTM links, the first-party pixel, pixel event mappings, conversion triggers, or checkout webhooks. Gives the setup order and the verification steps that prove data is actually flowing. Read decisa-orientation first.
+description: Use this when a user wants to start tracking conversions in Decisa, set up or verify attribution — UTM links, the first-party pixel, pixel event mappings, conversion triggers, or checkout webhooks — or asks for their Decisa API key or environment variables. Gives the setup order and the verification steps that prove data is actually flowing. Read decisa-orientation first.
 globs:
 alwaysApply: false
 ---
@@ -22,6 +22,14 @@ webhook **self-activates** `attribution_enabled` — there is no manual toggle.
    `update_utm_link` / `delete_utm_link`.
 2. **Install the pixel.** `create_pixel` provisions the first-party tracker; embed
    it on the site. `set_pixel_focus` to make a pixel the active one for the session.
+   For **Meta**, pass only the name and the Pixel ID (`external_id`), then call
+   `connect_meta_pixel`: conversions go out through the connected Meta login, so there
+   is no token to find or paste. Do not walk the user through Events Manager. If it
+   answers `META_NOT_CONNECTED` or `PIXEL_NOT_ACCESSIBLE`, call
+   `generate_connection_link`, send the user that one link, then call it again. Before
+   saying it works, confirm that a real event was delivered (`list_conversions`). If
+   Meta refuses it, the user can paste a token on the pixel in Decisa, and that token
+   takes priority.
    For **ChatGPT Ads** (platform `openai`), pass only the name and the Pixel ID
    (`external_id`, the `pixel_id` from `list_openai_conversion_pixels`). **Never
    ask for, or pass, its Conversions API key**: Decisa refuses it on the agent
@@ -39,12 +47,25 @@ webhook **self-activates** `attribution_enabled` — there is no manual toggle.
    `update_pixel_event_mapping` / `delete_pixel_event_mapping`.
 4. **Define what counts as a conversion.** `create_conversion_trigger` (group them
    with `create_trigger_group`) sets the rules that turn raw events into conversions.
-5. **Connect checkout webhooks** for server-side purchase truth. Decisa handles the
+5. **Give the app its keys.** When the app sends sales or events from its server, or
+   the user asks where to get their Decisa keys, call `create_workspace_api_key`. Do
+   not explain how to do it in the dashboard. Pick the name yourself and keep the
+   default scopes. Then finish the job:
+   - If you can edit the app's environment (a git-ignored `.env`, or its hosting),
+     set the variables there. Restarting or redeploying a live app needs the user's OK.
+   - Otherwise reply with `env_block` in a code block, so the user gets a copy button,
+     plus one line on where to paste it.
+
+   Leave out variables the app already has. Never commit the key or put it in browser
+   code. The key is shown only once: if it is lost, create another and remove the old
+   one with `revoke_workspace_api_key`. `list_workspace_api_keys` shows `last_used_at`
+   once the app is sending.
+6. **Connect checkout webhooks** for server-side purchase truth. Decisa handles the
    major brands directly (Shopify, Stripe) plus the Brazilian info-product ecosystem
    (Kiwify, Hotmart, Cakto, Eduzz, Monetizze, Yampi, NuvemShop), with a config-driven
    generic mapper for the long tail of "-Pay" gateways. Secret rotation:
    `rotate_inbound_webhook_secret`.
-6. **Set the model.** `get_attribution_config` / `set_attribution_config` controls
+7. **Set the model.** `get_attribution_config` / `set_attribution_config` controls
    the attribution model (e.g. last-click) and windows.
 
 ## Verify it's actually flowing (do not skip)
