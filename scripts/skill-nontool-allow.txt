@@ -63,3 +63,9 @@ image_hash
 video_id
 rule
 next
+item_ids
+sequence
+step_id
+steps
+test
+test_id

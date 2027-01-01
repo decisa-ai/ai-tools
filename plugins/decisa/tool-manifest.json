@@ -159,6 +159,12 @@
             ]
         },
         {
+            "name": "copy_meta_ad_with_creative",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "create_app",
             "capabilities": [
                 "attribution"
@@ -184,6 +190,12 @@
         },
         {
             "name": "create_bulk_meta_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_campaign_from_creatives",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1677,6 +1689,12 @@
             "capabilities": []
         },
         {
+            "name": "turn_on_meta_ads",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "unfavorite_campaign",
             "capabilities": [
                 "campaign_management"
@@ -1927,5 +1945,5 @@
             ]
         }
     ],
-    "count": 330
+    "count": 333
 }
