@@ -36,6 +36,14 @@ translate each platform faithfully with strong defaults — not to flatten them.
 - `create_meta_campaign` → `create_meta_adset` → `create_meta_ad`
 - Creative: `create_meta_creative` (upload assets via
   `create_meta_creative_upload_intent` / `upload_meta_ad_image` / `upload_meta_video`)
+- From a creative Decisa keeps: `send_creative_to_meta`, then pass the returned
+  `image_hash`, `video_id` or `cards` (a carousel) to `create_meta_creative`. Give the
+  ad exactly the creative's name: that is how Decisa shows where it runs.
+- Remarketing: `create_meta_custom_audience` with a `rule` (visited a page, watched a
+  video, interacted with Facebook or Instagram), one source per audience. List them in
+  the targeting of `create_meta_adset`, leave out people who already converted, and
+  use its frequency cap so nobody sees the same ad too often. Read the sizes with
+  `list_meta_custom_audiences` before promising reach: very small audiences don't run.
 - Audiences: `create_meta_custom_audience`, `create_meta_lookalike_audience`;
   validate interests with `validate_meta_interests` / `get_meta_interest_suggestions`
 
@@ -52,6 +60,11 @@ works without a Meta account.
 An audience here is a folder that describes a person. It is **not** a targeting
 audience on the ad network, such as one from `create_meta_custom_audience`.
 
+**Start with `get_creative_next_steps`** when the user asks for help with ads or
+creatives, or doesn't know where to begin. Most have never advertised: explain only
+the `next` step in one or two plain sentences, offer to do it with them, and call it
+again when it is done.
+
 1. **Look first** — `list_creative_audiences`, then `get_creative_audience` for the
    persona, the creatives in order and what each one talks about. Read it before you
    write a new script, so you don't repeat a topic.
@@ -62,22 +75,61 @@ audience on the ad network, such as one from `create_meta_custom_audience`.
    machine: confirm the exact file, then run the command it returns. For a file
    Decisa already keeps, `list_creative_files` → `add_creative_to_audience`. The same
    file can be in several audiences.
-4. **One topic per video** — say in a few words what it talks about, such as the
+   For a carousel, send 2 to 10 images without an audience, then join them in order
+   with `create_creative_carousel`. It works like any other creative.
+4. **One topic per creative** — say in a few words what it talks about, such as the
    objection it answers. Set it when adding the file, or later with
    `update_audience_creative`.
-5. **Choose how the folder is used** (the mode of the audience):
-   - **test** (default): try several creatives and keep the best. The folder does not
-     run the test or pick a winner. Judge by the results of the real ads, for example
-     with `list_creative_performance`; with no ads running there is no winner yet.
-   - **sequence**: each video answers the next objection. Set the order with
-     `order_audience_creatives`, sending every item id exactly once.
+5. **Let the user pick one of three paths**, explained in one plain sentence each:
+   find the best one (test), tell it in order (sequence), or a sequence where one or
+   more steps are tested too. The first is the mode `test`; the other two are `sequence`.
+   - **test** (default): compare creatives and keep the best. Plan it with
+     `create_creative_test`: say what each one is and let the user choose which go in,
+     from any audience, even one already in another test. Take as many versions as
+     the user wants; past 4, say in plain words that they share the budget and the
+     answer takes longer, and let the user decide. Then make the ads (see "From the
+     folder to the campaign"), link them with `start_creative_test`, follow with `get_creative_test`
+     and close with `finish_creative_test`. Nothing is decided before 7 full days.
+     If one has a small mistake (a word, a price), do not restart: create the corrected
+     ad in the same ad set, paused, with `copy_meta_ad_with_creative`, then record the swap with `replace_creative_test_piece`. It
+     keeps its letter, the old numbers stay apart and that version needs 7 days again.
+     The swap turns no ad on or off; do that only with the user's yes.
+     For a conclusive answer, have Meta split the audience: see
+     `get_creative_split_test_plan`.
+   - **sequence**: each creative answers the next objection. Set the order with
+     `order_audience_creatives`, sending every item id exactly once: `item_ids` for one
+     creative per step, or `steps` when a step has versions that compete (version A
+     first). Plan the test of that step with `create_creative_test` and its `step_id`
+     from `get_creative_audience`. Compare only versions of the same step. The winner
+     becomes version A of the next test of that step; the other steps go on.
 
-**The sequence is only a plan.** Decisa does not build it on the ad network, and no
-network enforces the order. Say so whenever you set or show one.
+**The sequence is a plan until you build the ads.** No network enforces the order. On
+Meta you can get close: one ad set per stage, with audiences of increasing age (such
+as 7, 14 and 30 days) that leave out the earlier stage. Show the audiences, texts and
+budget first, create everything PAUSED, and turn it on only after a clear yes.
 
-Nothing here creates an ad, sends a file to an ad network or spends money. To
-advertise with a video on Meta, upload it to the ad account (see the Meta hierarchy
-above) and build the ad as usual.
+### From the folder to the campaign (Meta)
+
+1. **Check what is missing** with `get_meta_business_assets`: a Facebook page, and a
+   pixel unless the goal is only a visit. If one is missing, say which and how to get
+   it in plain words. The creatives stay ready.
+2. **`create_campaign_from_creatives`** makes one campaign with one ad per creative,
+   each named exactly like its file, all PAUSED. One group per test, or one per step of
+   the sequence, each with its own daily budget. Pass the `test_id` of each planned
+   test, so its ads are linked to it. Before it, show the link, text, country, ages and
+   the total per day. It targets whole countries: for one city, adjust the ad set
+   before turning on. Conversation goals are not supported here.
+3. Send it as in `changeset-safety` and read `get_changeset` until it is applied. If it
+   failed halfway, apply the same changeset again: it goes on from where it stopped.
+4. **Turning on is a second yes.** `turn_on_meta_ads` drafts it and reads Meta now. Tell
+   the user what its description says: the amount (a day, in total, or not known; never
+   guess one), and the name of each ad or ad set that was left on inside something paused
+   and will be paused so it stays off. Only after a clear yes to the amount and to those
+   names, send it, wait until it is applied, then `start_creative_test`. If it fails
+   because the budget went up, nothing was turned on: draft it again and ask again.
+
+Apart from that and `send_creative_to_meta`, which only copies the file to the ad
+account, nothing in the folders reaches an ad network or spends money.
 
 These changes apply at once, with no changeset to review:
 - `remove_creative_from_audience` keeps the file. `rename_creative_file` only changes

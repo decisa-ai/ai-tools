@@ -165,6 +165,12 @@
             ]
         },
         {
+            "name": "copy_meta_ad_with_creative",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "create_app",
             "capabilities": [
                 "attribution"
@@ -195,6 +201,12 @@
             ]
         },
         {
+            "name": "create_campaign_from_creatives",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "create_changeset",
             "capabilities": [
                 "campaign_management"
@@ -208,6 +220,12 @@
         },
         {
             "name": "create_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_creative_carousel",
             "capabilities": [
                 "campaign_management"
             ]
@@ -704,6 +722,12 @@
         },
         {
             "name": "get_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_creative_next_steps",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1451,6 +1475,12 @@
             ]
         },
         {
+            "name": "replace_creative_test_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "reseed_funnel",
             "capabilities": [
                 "attribution"
@@ -1559,6 +1589,12 @@
             ]
         },
         {
+            "name": "send_creative_to_meta",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "set_app_pixels",
             "capabilities": [
                 "attribution"
@@ -1661,6 +1697,12 @@
         {
             "name": "test_connection",
             "capabilities": []
+        },
+        {
+            "name": "turn_on_meta_ads",
+            "capabilities": [
+                "campaign_management"
+            ]
         },
         {
             "name": "unfavorite_campaign",
@@ -1913,5 +1955,5 @@
             ]
         }
     ],
-    "count": 328
+    "count": 335
 }

@@ -60,3 +60,16 @@ pixel_id
 # create_workspace_api_key / list_workspace_api_keys result fields
 env_block
 last_used_at
+
+# creatives: arguments and answer fields
+cards
+image_hash
+video_id
+rule
+next
+item_ids
+sequence
+step_id
+steps
+test
+test_id
