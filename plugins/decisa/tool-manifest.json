@@ -23,6 +23,12 @@
             ]
         },
         {
+            "name": "add_creative_to_test",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "add_google_keywords",
             "capabilities": [
                 "campaign_management"
@@ -2057,5 +2063,5 @@
             ]
         }
     ],
-    "count": 352
+    "count": 353
 }

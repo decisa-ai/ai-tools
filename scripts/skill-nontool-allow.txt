@@ -77,3 +77,11 @@ test_id
 asset_type
 logo
 replace_existing
+ad_id
+ad_needed
+reading
+strong
+weak
+
+# Field of a content piece (update_content_piece), not a tool
+published_url

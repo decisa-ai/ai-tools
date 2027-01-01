@@ -38,7 +38,9 @@ adjust, and `update_content_theme` to move the day.
 open Content in Decisa, look, and approve.
 
 **6. After posting.** When the user says it was posted, call
-`mark_content_pieces_posted`. To reuse a good piece as an ad,
+`mark_content_pieces_posted`. Keep the link of where it was published with
+`update_content_piece` (`published_url`): Instagram, or the business's own site or
+app, such as a full lesson. To reuse a good piece as an ad,
 `send_content_piece_to_ads` puts it in an audience; it creates no ad and spends
 nothing.
 
@@ -48,7 +50,9 @@ nothing.
   the user liked it in the chat.
 - **Nothing is published by Decisa.** The day and time are a suggestion, and the
   person posts by hand. Never promise automatic posting.
+- **Decisa keeps the material; customers do not watch it there.** The link points to
+  where they do. Use only a link the user gave.
 - **How posts do is not measured.** Do not claim a post worked.
-- **Changing an approved piece** sends it back to approval, except for its day and
-  time. Say so before changing it.
+- **Changing an approved piece** sends it back to approval, except for its day,
+  time and link. Say so before changing it.
 - **Confirm before** `delete_content_theme`: captions are lost, files stay.
