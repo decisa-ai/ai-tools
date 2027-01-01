@@ -95,6 +95,12 @@
             ]
         },
         {
+            "name": "archive_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "archive_creative_audience",
             "capabilities": [
                 "campaign_management"
@@ -208,6 +214,24 @@
         },
         {
             "name": "create_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_content_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_content_theme",
             "capabilities": [
                 "campaign_management"
             ]
@@ -507,6 +531,18 @@
             ]
         },
         {
+            "name": "delete_content_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "delete_content_theme",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "delete_conversion_trigger",
             "capabilities": [
                 "attribution"
@@ -710,6 +746,18 @@
         },
         {
             "name": "get_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_content_week",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1083,6 +1131,12 @@
             ]
         },
         {
+            "name": "list_content_collections",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_conversion_destinations",
             "capabilities": [
                 "attribution"
@@ -1317,6 +1371,12 @@
             "capabilities": []
         },
         {
+            "name": "mark_content_pieces_posted",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "mark_notification_read",
             "capabilities": []
         },
@@ -1328,6 +1388,12 @@
         },
         {
             "name": "order_audience_creatives",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "order_content_pieces",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1589,6 +1655,12 @@
             ]
         },
         {
+            "name": "send_content_piece_to_ads",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "send_creative_to_meta",
             "capabilities": [
                 "campaign_management"
@@ -1695,6 +1767,12 @@
             ]
         },
         {
+            "name": "suggest_content_themes",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "sync_ad_account",
             "capabilities": [
                 "campaign_management"
@@ -1752,6 +1830,24 @@
         },
         {
             "name": "update_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_content_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_content_theme",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1961,5 +2057,5 @@
             ]
         }
     ],
-    "count": 336
+    "count": 352
 }

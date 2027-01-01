@@ -51,6 +51,8 @@ Eso te da, en un solo paso:
     aísla si los eventos no llegan, no están mapeados o no se están entregando.
   - **audit-and-optimize** — el bucle del advisor: leer hallazgos de auditoría/señales
     → explicar → redactar la corrección como changeset → aplicar con seguridad.
+  - **content-plan** — qué publicar cada día: carpetas, temas y piezas que la IA
+    prepara y una persona aprueba.
   - **automations** — el motor de reglas: sugerencias, plantillas y reglas que
     proponen cambios en borrador para revisión (nunca gastan de forma autónoma).
   - **funnels** — construye y diagnostica embudos de conversión; encuentra dónde
