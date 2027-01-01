@@ -134,6 +134,13 @@ again when it is done.
      ad in the same ad set, paused, with `copy_meta_ad_with_creative`, then record the swap with `replace_creative_test_piece`. It
      keeps its letter, the old numbers stay apart and that version needs 7 days again.
      The swap turns no ad on or off; do that only with the user's yes.
+     One more creative for a test that exists: `add_creative_to_test`. It enters as the next
+     letter and, if the test is running, counts only from that day, so all of them need 7
+     more days. Leave out `ad_id`; ask which ad it is only when the tool answers `ad_needed`.
+     A new creative in the audience enters by itself while the test has not started.
+     For what to change in the next one, read `reading` of each version in
+     `get_creative_test`: keep what is `strong`, change what is `weak`, and say nothing about
+     `unknown`. It explains the result and never decides who wins.
      For a conclusive answer, have Meta split the audience: see
      `get_creative_split_test_plan`.
    - **sequence**: each creative answers the next objection. Set the order with
