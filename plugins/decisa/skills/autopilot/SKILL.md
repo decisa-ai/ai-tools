@@ -28,6 +28,8 @@ in the panel. If asked to, say where it is.
    - `autopilot_pause_ad` turns off an ad that is losing, and its version in the test.
    - `autopilot_create_ad` copies an ad inside its own ad set with the new creative, paused.
    - `autopilot_turn_on_ad` turns it on and puts it in the test as the next letter.
+   It never leaves an ad set without an ad on and never restarts spending somebody stopped
+   (`autopilot_nothing_on`).
    Each answer says what the server refused and why. A refusal is final: never look for
    another tool that does the same thing.
 3. `get_autopilot` says whether the network accepted each step. Report what it says, not
