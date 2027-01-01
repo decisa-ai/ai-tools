@@ -30,6 +30,13 @@ translate each platform faithfully with strong defaults — not to flatten them.
   `create_google_shopping_listing_group_tree`
 - Extensions: `create_google_sitelink`, `create_google_callout`,
   `create_google_structured_snippet`
+- Company logo beside the ads: `set_google_business_logo`, on one campaign or the whole
+  account (Search, Shopping and Performance Max). It uploads the image and links it in
+  one draft, so there is no upload step before it. Use a square PNG or JPG of at least
+  128x128 (1200x1200 is better). To see the current logo, call `list_google_assets` with
+  `asset_type` set to `logo`. Pass `replace_existing` only when the user wants the
+  current logo replaced. Google shows a logo only for verified advertisers and after its
+  own review, so do not promise when it will appear.
 - Targeting: `set_google_geo_targeting`, `set_google_language_targeting`
 
 **Meta**

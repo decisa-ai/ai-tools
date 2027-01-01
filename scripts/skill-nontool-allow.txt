@@ -73,3 +73,7 @@ step_id
 steps
 test
 test_id
+# google company logo: arguments
+asset_type
+logo
+replace_existing

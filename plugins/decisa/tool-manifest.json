@@ -1641,6 +1641,12 @@
             "capabilities": []
         },
         {
+            "name": "set_google_business_logo",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "set_google_conversion_action_primary",
             "capabilities": [
                 "attribution"
@@ -1955,5 +1961,5 @@
             ]
         }
     ],
-    "count": 335
+    "count": 336
 }
