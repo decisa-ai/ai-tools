@@ -11,6 +11,8 @@ applied instantly. They go through a **changeset**: a previewable, approvable,
 auditable, reversible draft. This is the single most important safety property of
 the product — honor it.
 
+The one exception is a run the user switched on in the panel: see `autopilot`.
+
 ## The lifecycle
 
 ```

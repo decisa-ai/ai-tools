@@ -82,3 +82,13 @@ ad_needed
 reading
 strong
 weak
+# autopilot: skill name, arguments and answers
+autopilot
+trigger
+schedule
+manual
+allowed
+how
+autopilot_off
+autopilot_ran_today
+next_move
