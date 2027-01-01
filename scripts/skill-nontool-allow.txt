@@ -56,3 +56,10 @@ chatgpt
 # create_pixel arguments
 external_id
 pixel_id
+
+# creatives: arguments and answer fields
+cards
+image_hash
+video_id
+rule
+next
