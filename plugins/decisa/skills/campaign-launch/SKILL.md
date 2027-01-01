@@ -119,6 +119,10 @@ again when it is done.
      from any audience, even one already in another test. Then create one ad per
      creative, link them with `start_creative_test`, follow with `get_creative_test`
      and close with `finish_creative_test`. Nothing is decided before 7 full days.
+     If one has a small mistake (a word, a price), do not restart: create the corrected
+     ad in the same ad set, then record the swap with `replace_creative_test_piece`. It
+     keeps its letter, the old numbers stay apart and that version needs 7 days again.
+     The swap turns no ad on or off; do that only with the user's yes.
      For a conclusive answer, have Meta split the audience: see
      `get_creative_split_test_plan`.
    - **sequence**: each creative answers the next objection. Set the order with
