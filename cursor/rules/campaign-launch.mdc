@@ -121,8 +121,12 @@ budget first, create everything PAUSED, and turn it on only after a clear yes.
    before turning on. Conversation goals are not supported here.
 3. Send it as in `changeset-safety` and read `get_changeset` until it is applied. If it
    failed halfway, apply the same changeset again: it goes on from where it stopped.
-4. **Turning on is a second yes.** Say how much it will spend per day, and only after
-   a clear yes to that amount use `turn_on_meta_ads`, then `start_creative_test`.
+4. **Turning on is a second yes.** `turn_on_meta_ads` drafts it and reads Meta now. Tell
+   the user what its description says: the amount (a day, in total, or not known; never
+   guess one), and the name of each ad or ad set that was left on inside something paused
+   and will be paused so it stays off. Only after a clear yes to the amount and to those
+   names, send it, wait until it is applied, then `start_creative_test`. If it fails
+   because the budget went up, nothing was turned on: draft it again and ask again.
 
 Apart from that and `send_creative_to_meta`, which only copies the file to the ad
 account, nothing in the folders reaches an ad network or spends money.
