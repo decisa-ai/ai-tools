@@ -55,6 +55,8 @@ Eso te da, en un solo paso:
     prepara y una persona aprueba.
   - **automations** — el motor de reglas: sugerencias, plantillas y reglas que
     proponen cambios en borrador para revisión (nunca gastan de forma autónoma).
+  - **autopilot** — la rutina diaria que el usuario encendió en el panel: qué puede hacer
+    sin preguntar y el informe que deja.
   - **funnels** — construye y diagnostica embudos de conversión; encuentra dónde
     abandonan los usuarios.
 

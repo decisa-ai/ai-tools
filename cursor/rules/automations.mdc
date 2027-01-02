@@ -9,7 +9,8 @@ alwaysApply: false
 Decisa's automation engine is a **draft-only executor** (Rule 17): a rule evaluates
 conditions and, when it fires, produces a *proposed change* that still flows through
 the changeset review path — it does not move money on its own. Treat automations as
-a standing advisor, not an autopilot, and make that explicit to the user.
+a standing advisor and make that explicit to the user. For a run that acts by itself
+every day, see `autopilot`.
 
 ## Preconditions
 

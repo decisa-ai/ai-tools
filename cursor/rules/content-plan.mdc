@@ -26,7 +26,8 @@ with the fact behind each one. Say where each idea came from. With no data, say
 so and ask what customers have been asking. Ideas of your own are welcome when
 you say they are yours.
 
-**3. Bring the files.** `create_creative_upload_intent` uploads videos and images;
+**3. Bring the files.** `create_creative_upload_intent` uploads videos and images,
+each with how it was made;
 `list_creative_files` finds those already kept.
 
 **4. Create it.** `create_content_collection` if a folder is missing, then

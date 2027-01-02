@@ -141,6 +141,24 @@
             ]
         },
         {
+            "name": "autopilot_create_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "autopilot_pause_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "autopilot_turn_on_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "bulk_delete_conversion_triggers",
             "capabilities": [
                 "attribution"
@@ -148,6 +166,12 @@
         },
         {
             "name": "cancel_openai_custom_audience_operation",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "compare_creatives",
             "capabilities": [
                 "campaign_management"
             ]
@@ -711,6 +735,12 @@
             ]
         },
         {
+            "name": "finish_autopilot_run",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "finish_creative_test",
             "capabilities": [
                 "campaign_management"
@@ -736,6 +766,12 @@
             "name": "get_attribution_match_rate",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "get_autopilot",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -776,6 +812,12 @@
         },
         {
             "name": "get_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_creative_dossier",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1002,6 +1044,12 @@
         },
         {
             "name": "get_openai_product_feed_settings",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_payback_report",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1501,6 +1549,12 @@
             ]
         },
         {
+            "name": "remove_creative_test_version",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "remove_google_extension",
             "capabilities": [
                 "campaign_management"
@@ -1548,6 +1602,12 @@
         },
         {
             "name": "replace_creative_test_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "report_autopilot_schedule",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1604,6 +1664,12 @@
             "name": "run_automation_rule",
             "capabilities": [
                 "automations"
+            ]
+        },
+        {
+            "name": "save_creative_context",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -1761,7 +1827,19 @@
             ]
         },
         {
+            "name": "start_autopilot_run",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "start_creative_test",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "stop_autopilot",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1774,6 +1852,12 @@
         },
         {
             "name": "suggest_content_themes",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "switch_creative_test_version",
             "capabilities": [
                 "campaign_management"
             ]
@@ -2063,5 +2147,5 @@
             ]
         }
     ],
-    "count": 353
+    "count": 367
 }

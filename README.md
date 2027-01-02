@@ -51,6 +51,8 @@ That gives you, in one step:
     prepares and a person approves.
   - **automations** — the rules engine: suggestions, templates, and rules that
     propose draft changes for review (never spend autonomously).
+  - **autopilot** — the daily run the user switched on in the panel: what it may do
+    without asking, and the report it leaves.
   - **funnels** — build and diagnose conversion funnels; find where users drop off.
 
 ### First call, every session

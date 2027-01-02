@@ -83,5 +83,20 @@ reading
 strong
 weak
 
+# Payback report flag (get_payback_report)
+too_early
+
+# autopilot: skill name, arguments and answers
+autopilot
+trigger
+schedule
+manual
+allowed
+how
+autopilot_nothing_on
+autopilot_off
+autopilot_ran_today
+next_move
+
 # Field of a content piece (update_content_piece), not a tool
 published_url
