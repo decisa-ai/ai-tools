@@ -101,6 +101,12 @@
             ]
         },
         {
+            "name": "archive_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "archive_creative_audience",
             "capabilities": [
                 "campaign_management"
@@ -160,6 +166,12 @@
         },
         {
             "name": "cancel_openai_custom_audience_operation",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "compare_creatives",
             "capabilities": [
                 "campaign_management"
             ]
@@ -232,6 +244,24 @@
         },
         {
             "name": "create_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_content_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "create_content_theme",
             "capabilities": [
                 "campaign_management"
             ]
@@ -531,6 +561,18 @@
             ]
         },
         {
+            "name": "delete_content_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "delete_content_theme",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "delete_conversion_trigger",
             "capabilities": [
                 "attribution"
@@ -751,6 +793,18 @@
             ]
         },
         {
+            "name": "get_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_content_week",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "get_conversion_evidence",
             "capabilities": [
                 "attribution"
@@ -758,6 +812,12 @@
         },
         {
             "name": "get_creative_audience",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "get_creative_dossier",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1125,6 +1185,12 @@
             ]
         },
         {
+            "name": "list_content_collections",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_conversion_destinations",
             "capabilities": [
                 "attribution"
@@ -1339,6 +1405,12 @@
             ]
         },
         {
+            "name": "list_shared_budgets",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "list_test_events",
             "capabilities": [
                 "attribution"
@@ -1359,6 +1431,12 @@
             "capabilities": []
         },
         {
+            "name": "mark_content_pieces_posted",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "mark_notification_read",
             "capabilities": []
         },
@@ -1370,6 +1448,12 @@
         },
         {
             "name": "order_audience_creatives",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "order_content_pieces",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1589,6 +1673,12 @@
             ]
         },
         {
+            "name": "save_creative_context",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "save_creative_test_learning",
             "capabilities": [
                 "campaign_management"
@@ -1640,6 +1730,12 @@
             "name": "seed_funnel",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "send_content_piece_to_ads",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -1761,6 +1857,12 @@
             ]
         },
         {
+            "name": "suggest_content_themes",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "switch_creative_test_version",
             "capabilities": [
                 "campaign_management"
@@ -1824,6 +1926,24 @@
         },
         {
             "name": "update_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_content_collection",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_content_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "update_content_theme",
             "capabilities": [
                 "campaign_management"
             ]
@@ -2033,5 +2153,5 @@
             ]
         }
     ],
-    "count": 348
+    "count": 368
 }

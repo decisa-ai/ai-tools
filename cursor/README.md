@@ -57,6 +57,7 @@ one based on what you're doing, from its `description`. Start with
 | `attribution-setup` | UTM links, pixel, event mappings, conversion triggers, and the verification steps. |
 | `signals-diagnostics` | Read-only triage when tracking looks broken. |
 | `audit-and-optimize` | The advisor loop: read findings/signals → explain → draft the fix → apply. |
+| `content-plan` | What to post each day: folders, themes and pieces the AI prepares and a person approves. |
 | `automations` | The rules engine: suggestions, templates, rules that propose drafts (never spend autonomously). |
 | `autopilot` | The daily run the user switched on in the panel: what it may do without asking, and its report. |
 | `funnels` | Build and diagnose conversion funnels; find where users drop off. |

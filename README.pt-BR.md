@@ -51,6 +51,8 @@ Isso te dá, em um único passo:
     estão sendo entregues.
   - **audit-and-optimize** — o loop do advisor: ler achados de auditoria/sinais →
     explicar → rascunhar a correção como changeset → aplicar com segurança.
+  - **content-plan** — o que postar em cada dia: pastas, temas e peças que a IA
+    prepara e uma pessoa aprova.
   - **automations** — o motor de regras: sugestões, templates e regras que propõem
     mudanças em rascunho para revisão (nunca gastam de forma autônoma).
   - **autopilot** — a rotina diária que o usuário ligou no painel: o que ela pode fazer
