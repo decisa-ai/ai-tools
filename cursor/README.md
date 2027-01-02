@@ -58,6 +58,7 @@ one based on what you're doing, from its `description`. Start with
 | `signals-diagnostics` | Read-only triage when tracking looks broken. |
 | `audit-and-optimize` | The advisor loop: read findings/signals → explain → draft the fix → apply. |
 | `automations` | The rules engine: suggestions, templates, rules that propose drafts (never spend autonomously). |
+| `autopilot` | The daily run the user switched on in the panel: what it may do without asking, and its report. |
 | `funnels` | Build and diagnose conversion funnels; find where users drop off. |
 
 ## First call, every session

@@ -53,6 +53,8 @@ Isso te dá, em um único passo:
     explicar → rascunhar a correção como changeset → aplicar com segurança.
   - **automations** — o motor de regras: sugestões, templates e regras que propõem
     mudanças em rascunho para revisão (nunca gastam de forma autônoma).
+  - **autopilot** — a rotina diária que o usuário ligou no painel: o que ela pode fazer
+    sem perguntar e o relatório que deixa.
   - **funnels** — construa e diagnostique funis de conversão; descubra onde os
     usuários abandonam.
 

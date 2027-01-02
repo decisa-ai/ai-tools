@@ -135,6 +135,24 @@
             ]
         },
         {
+            "name": "autopilot_create_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "autopilot_pause_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "autopilot_turn_on_ad",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "bulk_delete_conversion_triggers",
             "capabilities": [
                 "attribution"
@@ -675,6 +693,12 @@
             ]
         },
         {
+            "name": "finish_autopilot_run",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "finish_creative_test",
             "capabilities": [
                 "campaign_management"
@@ -700,6 +724,12 @@
             "name": "get_attribution_match_rate",
             "capabilities": [
                 "attribution"
+            ]
+        },
+        {
+            "name": "get_autopilot",
+            "capabilities": [
+                "campaign_management"
             ]
         },
         {
@@ -1441,6 +1471,12 @@
             ]
         },
         {
+            "name": "remove_creative_test_version",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "remove_google_extension",
             "capabilities": [
                 "campaign_management"
@@ -1488,6 +1524,12 @@
         },
         {
             "name": "replace_creative_test_piece",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "report_autopilot_schedule",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1695,13 +1737,31 @@
             ]
         },
         {
+            "name": "start_autopilot_run",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "start_creative_test",
             "capabilities": [
                 "campaign_management"
             ]
         },
         {
+            "name": "stop_autopilot",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "submit_changeset",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
+            "name": "switch_creative_test_version",
             "capabilities": [
                 "campaign_management"
             ]
@@ -1973,5 +2033,5 @@
             ]
         }
     ],
-    "count": 338
+    "count": 348
 }
