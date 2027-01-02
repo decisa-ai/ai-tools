@@ -989,6 +989,12 @@
             ]
         },
         {
+            "name": "get_payback_report",
+            "capabilities": [
+                "campaign_management"
+            ]
+        },
+        {
             "name": "get_recommendation_acceptance",
             "capabilities": []
         },
@@ -2027,5 +2033,5 @@
             ]
         }
     ],
-    "count": 347
+    "count": 348
 }
